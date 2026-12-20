@@ -1,0 +1,71 @@
+<html dir="ltr" lang="es" xmlns="http://www.w3.org/1999/xhtml" xmlns:b="http://www.google.com/2005/gml/b" xmlns:data="http://www.google.com/2005/gml/data" xmlns:expr="http://www.google.com/2005/gml/expr">
+<head>
+<link href="https://www.blogger.com/static/v1/widgets/2872013778-css_bundle_v2.css" rel="stylesheet" type="text/css">
+<meta charset="UTF-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>
+Entrada-01
+</title>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<!-- Chrome, Firefox OS and Opera -->
+<meta content="" name="theme-color">
+<!-- Windows Phone -->
+<meta content="" name="msapplication-navbutton-color">
+<meta content="blogger" name="generator">
+<link href="https://defaultsoho.blogspot.com/favicon.ico" rel="icon" type="image/x-icon">
+<link href="https://defaultsoho.blogspot.com/2026/12/entrada-01.html" rel="canonical">
+<link rel="alternate" type="application/atom+xml" title="DefaultSoho - Atom" href="https://defaultsoho.blogspot.com/feeds/posts/default">
+<link rel="alternate" type="application/rss+xml" title="DefaultSoho - RSS" href="https://defaultsoho.blogspot.com/feeds/posts/default?alt=rss">
+<link rel="service.post" type="application/atom+xml" title="DefaultSoho - Atom" href="https://www.blogger.com/feeds/728168683264598991/posts/default">
+
+<link rel="alternate" type="application/atom+xml" title="DefaultSoho - Atom" href="https://defaultsoho.blogspot.com/feeds/9147063684291571049/comments/default">
+<meta content="https://defaultsoho.blogspot.com/2026/12/entrada-01.html" property="og:url">
+<meta content="Entrada-01" property="og:title">
+<meta content="Texto de la Entrada-01" property="og:description">
+<style id="page-skin-1" type="text/css">
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+background: #f4f4f4;
+color: #222;
+font-family: Arial, Helvetica, sans-serif;
+font-size: 16px;
+line-height: 1.6;
+}
+
+</style>
+<link href="https://www.blogger.com/dyncss/728168683264598991/authorization.css?zx=596d650b-25db-46f0-b6ff-07322fa6974f" media="all" onload="if(media!='all')media='all'" rel="stylesheet"><noscript><link href='https://www.blogger.com/dyncss/728168683264598991/authorization.css?zx=596d650b-25db-46f0-b6ff-07322fa6974f' rel='stylesheet'/></noscript>
+<meta name="google-adsense-platform-account" content="ca-host-pub-1556223355139109">
+<meta name="google-adsense-platform-domain" content="blogspot.com">
+
+</head>
+
+<body>
+<header class="header">
+<h1>
+<a href="https://defaultsoho.blogspot.com/">
+DefaultSoho
+</a>
+</h1>
+<p class="description">
+<!--Can't find substitution for tag [blog.description]-->
+</p>
+</header>
+<main class="container">
+<div class="main no-items section" id="main" name="Entradas"></div>
+</main>
+<footer class="footer">
+DefaultSoho
+</footer>
+
+<script type="text/javascript" src="https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"></script>
+<script type="text/javascript">
+window['__wavt'] = 'AOHn_-3t0PmRsr5KvjQRvOcabGbP:1797797038881';_WidgetManager._Init('//www.blogger.com/rearrange?blogID\x3d728168683264598991','//defaultsoho.blogspot.com/2026/12/entrada-01.html','728168683264598991');
+_WidgetManager._SetDataContext([{'name': 'blog', 'data': {'blogId': '728168683264598991', 'title': 'DefaultSoho', 'url': 'https://defaultsoho.blogspot.com/2026/12/entrada-01.html', 'canonicalUrl': 'https://defaultsoho.blogspot.com/2026/12/entrada-01.html', 'homepageUrl': 'https://defaultsoho.blogspot.com/', 'searchUrl': 'https://defaultsoho.blogspot.com/search', 'canonicalHomepageUrl': 'https://defaultsoho.blogspot.com/', 'blogspotFaviconUrl': 'https://defaultsoho.blogspot.com/favicon.ico', 'bloggerUrl': 'https://www.blogger.com', 'hasCustomDomain': false, 'httpsEnabled': true, 'enabledCommentProfileImages': true, 'gPlusViewType': 'FILTERED_POSTMOD', 'adultContent': false, 'analyticsAccountNumber': '', 'encoding': 'UTF-8', 'locale': 'es', 'localeUnderscoreDelimited': 'es', 'languageDirection': 'ltr', 'isPrivate': false, 'isMobile': false, 'isMobileRequest': false, 'mobileClass': '', 'isPrivateBlog': false, 'isDynamicViewsAvailable': true, 'feedLinks': '\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22DefaultSoho - Atom\x22 href\x3d\x22https://defaultsoho.blogspot.com/feeds/posts/default\x22 /\x3e\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/rss+xml\x22 title\x3d\x22DefaultSoho - RSS\x22 href\x3d\x22https://defaultsoho.blogspot.com/feeds/posts/default?alt\x3drss\x22 /\x3e\n\x3clink rel\x3d\x22service.post\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22DefaultSoho - Atom\x22 href\x3d\x22https://www.blogger.com/feeds/728168683264598991/posts/default\x22 /\x3e\n\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22DefaultSoho - Atom\x22 href\x3d\x22https://defaultsoho.blogspot.com/feeds/9147063684291571049/comments/default\x22 /\x3e\n', 'meTag': '', 'adsenseHostId': 'ca-host-pub-1556223355139109', 'adsenseHasAds': false, 'adsenseAutoAds': false, 'boqCommentIframeForm': true, 'loginRedirectParam': '', 'isGoogleEverywhereLinkTooltipEnabled': true, 'view': '', 'dynamicViewsCommentsSrc': '//www.blogblog.com/dynamicviews/4224c15c4e7c9321/js/comments.js', 'dynamicViewsScriptSrc': '//www.blogblog.com/dynamicviews/6bfe1aef030c77de', 'plusOneApiSrc': 'https://apis.google.com/js/platform.js', 'disableGComments': true, 'interstitialAccepted': false, 'sharing': {'platforms': [{'name': 'Obtener enlace', 'key': 'link', 'shareMessage': 'Obtener enlace', 'target': ''}, {'name': 'Facebook', 'key': 'facebook', 'shareMessage': 'Compartir en Facebook', 'target': 'facebook'}, {'name': 'Escribe un blog', 'key': 'blogThis', 'shareMessage': 'Escribe un blog', 'target': 'blog'}, {'name': 'X', 'key': 'twitter', 'shareMessage': 'Compartir en X', 'target': 'twitter'}, {'name': 'Pinterest', 'key': 'pinterest', 'shareMessage': 'Compartir en Pinterest', 'target': 'pinterest'}, {'name': 'Correo electr\xf3nico', 'key': 'email', 'shareMessage': 'Correo electr\xf3nico', 'target': 'email'}], 'disableGooglePlus': true, 'googlePlusShareButtonWidth': 0, 'googlePlusBootstrap': '\x3cscript type\x3d\x22text/javascript\x22\x3ewindow.___gcfg \x3d {\x27lang\x27: \x27es\x27};\x3c/script\x3e'}, 'hasCustomJumpLinkMessage': false, 'jumpLinkMessage': 'Leer m\xe1s', 'pageType': 'item', 'postId': '9147063684291571049', 'pageName': 'Entrada-01', 'pageTitle': 'DefaultSoho: Entrada-01'}}, {'name': 'features', 'data': {}}, {'name': 'messages', 'data': {'edit': 'Editar', 'linkCopiedToClipboard': 'El enlace se ha copiado en el Portapapeles.', 'ok': 'Aceptar', 'postLink': 'Enlace de la entrada'}}, {'name': 'template', 'data': {'name': 'custom', 'localizedName': 'Personalizado', 'isResponsive': true, 'isAlternateRendering': false, 'isCustom': true}}, {'name': 'view', 'data': {'classic': {'name': 'classic', 'url': '?view\x3dclassic'}, 'flipcard': {'name': 'flipcard', 'url': '?view\x3dflipcard'}, 'magazine': {'name': 'magazine', 'url': '?view\x3dmagazine'}, 'mosaic': {'name': 'mosaic', 'url': '?view\x3dmosaic'}, 'sidebar': {'name': 'sidebar', 'url': '?view\x3dsidebar'}, 'snapshot': {'name': 'snapshot', 'url': '?view\x3dsnapshot'}, 'timeslide': {'name': 'timeslide', 'url': '?view\x3dtimeslide'}, 'isMobile': false, 'title': 'Entrada-01', 'description': 'Texto de la Entrada-01', 'url': 'https://defaultsoho.blogspot.com/2026/12/entrada-01.html', 'type': 'item', 'isSingleItem': true, 'isMultipleItems': false, 'isError': false, 'isPage': false, 'isPost': true, 'isHomepage': false, 'isArchive': false, 'isLabelSearch': false, 'postId': 9147063684291571049}}, {'name': 'widgets', 'data': [{'title': 'Entradas del blog', 'type': 'Blog', 'sectionId': 'main', 'id': 'Blog1', 'posts': [{'id': '9147063684291571049', 'title': 'Entrada-01', 'showInlineAds': false}], 'footerBylines': [{'regionName': 'footer1', 'items': [{'name': 'author', 'label': 'Publicado por'}, {'name': 'timestamp', 'label': 'en'}, {'name': 'comments', 'label': 'comentarios'}, {'name': 'icons', 'label': ''}]}, {'regionName': 'footer2', 'items': [{'name': 'labels', 'label': 'Etiquetas:'}]}, {'regionName': 'footer3', 'items': [{'name': 'location', 'label': 'Ubicaci\xf3n:'}]}], 'allBylineItems': [{'name': 'author', 'label': 'Publicado por'}, {'name': 'timestamp', 'label': 'en'}, {'name': 'comments', 'label': 'comentarios'}, {'name': 'icons', 'label': ''}, {'name': 'labels', 'label': 'Etiquetas:'}, {'name': 'location', 'label': 'Ubicaci\xf3n:'}]}]}]);
+_WidgetManager._RegisterWidget('_BlogView', new _WidgetInfo('Blog1', 'main', document.getElementById('Blog1'), {'cmtInteractionsEnabled': false, 'lightboxEnabled': true, 'lightboxModuleUrl': 'https://www.blogger.com/static/v1/jsbin/349020823-lbx__es.js', 'lightboxCssUrl': 'https://www.blogger.com/static/v1/v-css/828616780-lightbox_bundle.css'}, 'displayModeFull'));
+</script>
+
+</body>
+</html>
