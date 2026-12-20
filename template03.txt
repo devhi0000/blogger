@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html b:defaultwidgetversion='2' b:layoutsVersion='3' expr:dir='data:blog.languageDirection'
+    expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml'
+    xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data'
+    xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+    <head>
+        <meta charset='UTF-8' />
+        <meta content='width=device-width, initial-scale=1' name='viewport' />
+
+        <title>
+            <data:view.title.escaped />
+        </title>
+
+        <b:include data='blog' name='all-head-content' />
+
+        <b:skin><![CDATA[
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f4f4;
+      color: #222;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .header {
+      background: #222;
+      color: #fff;
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+
+    .header a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .description {
+      margin: 8px 0 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .post {
+      background: #fff;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+    }
+
+    .post-title {
+      font-size: 26px;
+      line-height: 1.3;
+      margin: 0 0 18px;
+    }
+
+    .post-title a {
+      color: #222;
+      text-decoration: none;
+    }
+
+    .post-body {
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    .post-body img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .post-body iframe {
+      max-width: 100%;
+    }
+
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .pager a {
+      display: inline-block;
+      padding: 10px 16px;
+      background: #222;
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+
+    .footer {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .post {
+        padding: 18px;
+      }
+
+      .post-title {
+        font-size: 22px;
+      }
+    }
+
+  ]]></b:skin>
+    </head>
+
+    <body>
+
+        <header class='header'>
+            <h1>
+                <a expr:href='data:blog.homepageUrl'>
+                    <data:blog.title />
+                </a>
+            </h1>
+
+            <p class='description'>
+                <data:blog.description />
+            </p>
+        </header>
+
+
+        <main class='container'>
+
+            <b:section class='main'
+                id='main'
+                maxwidgets='1'
+                name='Entradas'
+                showaddelement='no'>
+
+                <b:widget id='Blog1'
+                    locked='true'
+                    title='Blog Posts'
+                    type='Blog'
+                    version='2'
+                    visible='true' />
+
+            </b:section>
+        </main>
+
+
+        <footer class='footer'>
+            <data:blog.title />
+        </footer>
+
+    </body>
+</html>
