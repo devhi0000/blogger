@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+  <head>
+    <meta content='width=device-width, initial-scale=1' name='viewport'/>
+    <title><data:blog.pageTitle/></title>
+    <b:include data='blog' name='all-head-content'/>
+    <b:skin><![CDATA[
+      body { font-family: sans-serif; margin: 1em; }
+      .post { margin-bottom: 2em; }
+    ]]></b:skin>
+  </head>
+  <body>
+    <b:section id='main' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='Entradas' type='Blog' version='2'>
+        <b:includable id='main'>
+          <b:loop values='data:posts' var='post'>
+            <div class='post'>
+              <h2><data:post.title/></h2>
+              <div class='post-body'><data:post.body/></div>
+            </div>
+          </b:loop>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </body>
+</html>
